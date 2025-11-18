@@ -5,8 +5,6 @@ import fs from "fs";
 const app = express();
 app.use(cors());
 app.use(express.json());
-app.listen(3000, () => {});
-
 const FILE = "click.json";
 
 app.get("/number", (req, res) => {
